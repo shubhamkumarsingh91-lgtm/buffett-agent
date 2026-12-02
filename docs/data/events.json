@@ -487,7 +487,14 @@
 "place": "research",
 "kind": "rescore",
 "text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: RDDT (BUY candidate (start small), 82)."
+},
+{
+"t": "2026-12-02T17:43:09Z",
+"bot": "buffett",
+"place": "research",
+"kind": "rescore",
+"text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: CRWV (PASS (cash risk), 80)."
 }
 ],
-"generated": "2026-12-01T11:03:20Z"
+"generated": "2026-12-02T17:43:09Z"
 }
