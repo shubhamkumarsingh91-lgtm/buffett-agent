@@ -529,7 +529,21 @@
 "place": "research",
 "kind": "rescore",
 "text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: CRWV (PASS (cash risk), 80)."
+},
+{
+"t": "2026-12-08T07:49:48Z",
+"bot": "buffett",
+"place": "research",
+"kind": "rescore",
+"text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: CHYM (BUY candidate (start small), 76)."
+},
+{
+"t": "2026-12-08T07:49:48Z",
+"bot": "buffett",
+"place": "research",
+"kind": "verdicts",
+"text": "Changed its mind on GOOGL BUY candidate → WORTH RESEARCHING; MCD WORTH RESEARCHING → HOLD / NEUTRAL; BRK-B WORTH RESEARCHING → HOLD / NEUTRAL."
 }
 ],
-"generated": "2026-12-05T03:45:18Z"
+"generated": "2026-12-08T07:49:48Z"
 }
