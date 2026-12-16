@@ -1,8 +1,46 @@
 {
- "generated": "2026-12-15T16:09:16+00:00",
+ "generated": "2026-12-16T09:56:58+00:00",
  "version": 2,
  "count": 37,
- "failed": [],
+ "failed": [
+  "company:KO",
+  "company:AXP",
+  "company:AAPL",
+  "company:BRK-B",
+  "company:JNJ",
+  "company:PG",
+  "company:COST",
+  "company:V",
+  "company:MA",
+  "company:MSFT",
+  "company:GOOGL",
+  "company:AMZN",
+  "company:NVDA",
+  "company:JPM",
+  "company:PEP",
+  "company:MCD",
+  "company:SPCX",
+  "company:NOW",
+  "company:PNC",
+  "company:UNH",
+  "company:NFLX",
+  "company:ENVA",
+  "company:AMD",
+  "company:MU",
+  "company:ASML",
+  "company:SNOW",
+  "company:RVII",
+  "ipo:RDDT",
+  "ipo:ALAB",
+  "ipo:RBRK",
+  "ipo:SAIL",
+  "ipo:CRWV",
+  "ipo:ETOR",
+  "ipo:CRCL",
+  "ipo:CHYM",
+  "ipo:FIG",
+  "ipo:KLAR"
+ ],
  "stocks": [
   {
    "ticker": "RDDT",
@@ -199,7 +237,7 @@
     "SEC prospectus lookup failed (RuntimeError).",
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:36+00:00",
    "memo": {
     "headline": "BUY candidate (start small). Strong on IPO research and revenue quality at a reasonable price. If you buy, start small and add as it proves itself.",
@@ -483,7 +521,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:09:11+00:00",
    "memo": {
     "headline": "BUY candidate (start small). Strong on IPO research and revenue quality at a reasonable price. If you buy, start small and add as it proves itself.",
@@ -771,7 +809,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:53+00:00",
    "memo": {
     "headline": "PASS (cash risk). Only ~0.6 years of cash left at today's burn. Likely to raise money and dilute owners.",
@@ -1057,7 +1095,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:09:07+00:00",
    "memo": {
     "headline": "BUY candidate (start small). Strong on IPO research and revenue quality at a reasonable price. If you buy, start small and add as it proves itself.",
@@ -1341,7 +1379,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:40+00:00",
    "memo": {
     "headline": "WATCH (priced for perfection). Good business by the numbers, but at 22x sales the price already assumes years of flawless growth. Ritter's research says this is where IPO returns disappoint.",
@@ -1599,7 +1637,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:19+00:00",
    "memo": {
     "headline": "BUY candidate. Most of the great investors' tests agree. This deserves serious research time.",
@@ -1858,7 +1896,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:34+00:00",
    "memo": {
     "headline": "BUY candidate. Most of the great investors' tests agree. This deserves serious research time.",
@@ -2142,7 +2180,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:45+00:00",
    "memo": {
     "headline": "WATCH (priced for perfection). Good business by the numbers, but the price is far above what its cash flow supports even with strong growth. Wait for a better price.",
@@ -2407,7 +2445,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:26+00:00",
    "memo": {
     "headline": "WORTH RESEARCHING. Several lenses like it, others don't. Dig into the cons before buying.",
@@ -2688,7 +2726,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:09:02+00:00",
    "memo": {
     "headline": "WATCH. Promising, but not yet convincing. Watch the next two quarters.",
@@ -2949,7 +2987,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:22+00:00",
    "memo": {
     "headline": "WORTH RESEARCHING. Several lenses like it, others don't. Dig into the cons before buying.",
@@ -3228,7 +3266,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:09:15+00:00",
    "memo": {
     "headline": "WATCH. Promising, but not yet convincing. Watch the next two quarters.",
@@ -3513,7 +3551,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:49+00:00",
    "memo": {
     "headline": "WATCH (priced for perfection). Good business by the numbers, but the price is far above what its cash flow supports even with strong growth. Wait for a better price.",
@@ -3775,7 +3813,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:07+00:00",
    "memo": {
     "headline": "WORTH RESEARCHING. Several lenses like it, others don't. Dig into the cons before buying.",
@@ -4037,7 +4075,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:23+00:00",
    "memo": {
     "headline": "WORTH RESEARCHING. Several lenses like it, others don't. Dig into the cons before buying.",
@@ -4294,7 +4332,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:59+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -4552,7 +4590,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:06:56+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -4813,7 +4851,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:47+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -5094,7 +5132,7 @@
    "data_notes": [
     "Prospectus link unavailable: ticker not found in SEC's company list."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:58+00:00",
    "memo": {
     "headline": "WAIT for proof. Too many open questions on valuation or business quality.",
@@ -5350,7 +5388,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:06:47+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -5589,7 +5627,7 @@
    "data_notes": [
     "Limited multi-year history from free data source vs. the 10-year windows the original strategies were designed around."
    ],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:32+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -5799,7 +5837,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:11+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -6059,7 +6097,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:00+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -6315,7 +6353,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:38+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -6578,7 +6616,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:30+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -6840,7 +6878,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:55+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -7100,7 +7138,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:04+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -7359,7 +7397,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:13+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -7619,7 +7657,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:15+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -7879,7 +7917,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:06:52+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -8139,7 +8177,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:06:43+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -8402,7 +8440,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:09+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -8662,7 +8700,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:17+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -8923,7 +8961,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:42+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -9183,7 +9221,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:03+00:00",
    "memo": {
     "headline": "HOLD / NEUTRAL. No strong signal either way on the available data.",
@@ -9439,7 +9477,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:08:27+00:00",
    "memo": {
     "headline": "LIKELY PASS. Most lenses see meaningful gaps versus their criteria.",
@@ -9698,7 +9736,7 @@
     }
    ],
    "data_notes": [],
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-15T16:07:51+00:00",
    "memo": {
     "headline": "LIKELY PASS. Most lenses see meaningful gaps versus their criteria.",
