@@ -676,7 +676,14 @@
 "place": "research",
 "kind": "rescore",
 "text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: CRWV (PASS (cash risk), 80)."
+},
+{
+"t": "2027-01-01T03:00:55Z",
+"bot": "buffett",
+"place": "research",
+"kind": "rescore",
+"text": "Re-scored all 37 stocks (10 IPOs, 27 established companies) with every investor’s rules and a month of news for each. Top score: CRWV (PASS (cash risk), 80)."
 }
 ],
-"generated": "2026-12-31T02:54:38Z"
+"generated": "2027-01-01T03:00:55Z"
 }
